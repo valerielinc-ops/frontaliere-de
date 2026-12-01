@@ -224,7 +224,7 @@ A: Vergleichen Sie das konkrete Angebot nach Steuern, Versicherung, Pendel- und 
 ## Page Index (Auto-Generated Summary)
 
 - **Index Generated**: 2026-12-01
-- **Pages in this language**: 48338
+- **Pages in this language**: 48372
 - **Tax & Salary Calculators**: 459 pages
 - **Service Comparators**: 9 pages
 - **Tax & Pension**: 1 pages
@@ -234,5 +234,5 @@ A: Vergleichen Sie das konkrete Angebot nach Steuern, Versicherung, Pendel- und 
 - **Job Board**: 25103 pages
 - **Blog pages, hubs and archives**: 4452 pages
 - **Glossary**: 42 pages
-- **Other Pages**: 17908 pages
+- **Other Pages**: 17942 pages
 - **Full URL index**: [/llms-index.txt](https://frontaliereticino.ch/llms-index.txt)
