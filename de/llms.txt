@@ -224,15 +224,15 @@ A: Vergleichen Sie das konkrete Angebot nach Steuern, Versicherung, Pendel- und 
 ## Page Index (Auto-Generated Summary)
 
 - **Index Generated**: 2026-12-03
-- **Pages in this language**: 48209
+- **Pages in this language**: 49531
 - **Tax & Salary Calculators**: 459 pages
 - **Service Comparators**: 9 pages
 - **Tax & Pension**: 1 pages
 - **Practical Guides**: 20 pages
 - **Life in Ticino**: 334 pages
 - **Statistics**: 10 pages
-- **Job Board**: 24842 pages
+- **Job Board**: 26034 pages
 - **Blog pages, hubs and archives**: 4452 pages
 - **Glossary**: 42 pages
-- **Other Pages**: 18040 pages
+- **Other Pages**: 18170 pages
 - **Full URL index**: [/llms-index.txt](https://frontaliereticino.ch/llms-index.txt)
