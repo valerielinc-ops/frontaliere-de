@@ -223,15 +223,15 @@ A: Vergleichen Sie das konkrete Angebot nach Steuern, Versicherung, Pendel- und 
 
 ## Page Index (Auto-Generated Summary)
 
-- **Index Generated**: 2026-12-04
-- **Pages in this language**: 48981
+- **Index Generated**: 2026-12-05
+- **Pages in this language**: 48619
 - **Tax & Salary Calculators**: 459 pages
 - **Service Comparators**: 9 pages
 - **Tax & Pension**: 1 pages
 - **Practical Guides**: 20 pages
 - **Life in Ticino**: 334 pages
 - **Statistics**: 10 pages
-- **Job Board**: 25288 pages
+- **Job Board**: 24926 pages
 - **Blog pages, hubs and archives**: 4452 pages
 - **Glossary**: 42 pages
 - **Other Pages**: 18366 pages
