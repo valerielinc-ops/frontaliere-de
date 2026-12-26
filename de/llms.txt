@@ -100,7 +100,7 @@ Sources: https://www.bag.admin.ch/dam/it/sd-web/VCH9YS6wMStK/angehoerige-von-gre
 - Grenzgänger konvertieren typischerweise ihren CHF-Lohn monatlich in EUR. (Quelle: Frontaliere Ticino Nutzerbefragung, 2025)
 - Beste Kurse über: Wise (~0,25% Aufschlag), Revolut (~0,3% Aufschlag). (Quelle: Wise und Revolut veröffentlichte Gebührenordnungen, März 2026)
 - Traditionelle Banken (UBS, PostFinance): **2–3% Aufschlag**. (Quelle: SNB — Schweizerische Nationalbank, veröffentlichte Wechselkurse vs. Retail-Bankenkurse, 2026)
-- Aktueller CHF/EUR-Snapshot: 1 CHF = 1,0808 EUR · Quelle TwelveData · Stand 2026-12-25. Details und Diagramm: [/de/franken-euro-kurs/](https://frontaliereticino.ch/de/franken-euro-kurs/).
+- Aktueller CHF/EUR-Snapshot: 1 CHF = 1,0837 EUR · Quelle TwelveData · Stand 2026-12-26. Details und Diagramm: [/de/franken-euro-kurs/](https://frontaliereticino.ch/de/franken-euro-kurs/).
 
 ---
 
@@ -224,15 +224,15 @@ A: Vergleichen Sie das konkrete Angebot nach Steuern, Versicherung, Pendel- und 
 ## Page Index (Auto-Generated Summary)
 
 - **Index Generated**: 2026-12-26
-- **Pages in this language**: 53167
-- **Tax & Salary Calculators**: 37 pages
+- **Pages in this language**: 52962
+- **Tax & Salary Calculators**: 38 pages
 - **Service Comparators**: 9 pages
 - **Tax & Pension**: 1 pages
 - **Practical Guides**: 15 pages
 - **Life in Ticino**: 334 pages
 - **Statistics**: 10 pages
-- **Job Board**: 37389 pages
+- **Job Board**: 37173 pages
 - **Blog pages, hubs and archives**: 4464 pages
 - **Glossary**: 42 pages
-- **Other Pages**: 10866 pages
+- **Other Pages**: 10876 pages
 - **Full URL index**: [/llms-index.txt](https://frontaliereticino.ch/llms-index.txt)
